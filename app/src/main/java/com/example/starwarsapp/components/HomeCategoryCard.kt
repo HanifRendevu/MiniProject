@@ -11,11 +11,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.example.starwarsapp.model.HomeCategory
 
 @Composable
 fun HomeCategoryCard(
-    category: HomeCategory,
+    title: String,
+    subtitle: String,
     onClick: () -> Unit
 ) {
     Card(
@@ -27,11 +27,11 @@ fun HomeCategoryCard(
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
-                text = category.title,
+                text = title,
                 style = MaterialTheme.typography.headlineSmall
             )
             Text(
-                text = category.subtitle,
+                text = subtitle,
                 style = MaterialTheme.typography.bodyMedium
             )
         }
